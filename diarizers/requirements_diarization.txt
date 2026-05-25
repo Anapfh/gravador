@@ -5,11 +5,11 @@ python==3.10.*
 numpy==1.26.4
 
 # Torch stack (compatível com pyannote 3.x)
-torch==2.2.2
+torch==2.8.0
 torchaudio==2.2.2
 
 # Lightning (compatível)
-pytorch-lightning==2.1.4
+pytorch-lightning==2.6.1
 lightning-fabric==2.1.4
 lightning-utilities==0.10.1
 
